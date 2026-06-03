@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Política de Privacidade — Atendente AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0f0f0f;
+      --surface: #161616;
+      --border: #2a2a2a;
+      --text: #e8e4dc;
+      --muted: #888;
+      --accent: #c8f060;
+      --accent-dim: rgba(200,240,96,0.08);
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      line-height: 1.8;
+      min-height: 100vh;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 2rem 0;
+      background: var(--surface);
+    }
+
+    header .inner {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .logo-dot {
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+
+    header h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.4rem;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+    }
+
+    header span {
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-left: auto;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 4rem 2rem 6rem;
+    }
+
+    .hero {
+      margin-bottom: 4rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero h2 {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 400;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 1rem;
+    }
+
+    .hero h2 em {
+      font-style: italic;
+      color: var(--accent);
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      max-width: 520px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-dim);
+      border: 1px solid rgba(200,240,96,0.2);
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.3rem 0.8rem;
+      border-radius: 2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    section {
+      margin-bottom: 3rem;
+    }
+
+    section h3 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.25rem;
+      font-weight: 400;
+      margin-bottom: 0.75rem;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    section h3::before {
+      content: '';
+      display: inline-block;
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+
+    section p, section li {
+      color: #b0aba0;
+      font-size: 0.95rem;
+      margin-bottom: 0.5rem;
+    }
+
+    section ul {
+      padding-left: 1.2rem;
+      list-style: none;
+    }
+
+    section ul li::before {
+      content: '—';
+      color: var(--accent);
+      margin-right: 0.6rem;
+    }
+
+    .highlight-box {
+      background: var(--accent-dim);
+      border: 1px solid rgba(200,240,96,0.15);
+      border-radius: 8px;
+      padding: 1.25rem 1.5rem;
+      margin-top: 1rem;
+    }
+
+    .highlight-box p {
+      color: var(--text) !important;
+      font-size: 0.9rem !important;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 3rem 0;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem;
+      text-align: center;
+    }
+
+    footer p {
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="inner">
+    <div class="logo-dot"></div>
+    <h1>Atendente AI</h1>
+    <span>Política de Privacidade</span>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="badge">Documento Legal</div>
+    <h2>A tua privacidade<br/>é <em>levada a sério.</em></h2>
+    <p>Esta política explica como o serviço Atendente AI recolhe, usa e protege os dados das mensagens processadas via WhatsApp Business API.</p>
+  </div>
+
+  <section>
+    <h3>Quem somos</h3>
+    <p>O Atendente AI é um serviço de automação de atendimento ao cliente via WhatsApp, desenvolvido e operado para empresas em Angola e outros mercados lusófonos. O serviço utiliza inteligência artificial para responder mensagens de clientes em nome das empresas contratantes.</p>
+  </section>
+
+  <section>
+    <h3>Dados que recolhemos</h3>
+    <p>No âmbito da prestação do serviço, o Atendente AI pode processar os seguintes dados:</p>
+    <ul>
+      <li>Número de telefone do utilizador que envia mensagens</li>
+      <li>Conteúdo das mensagens de texto enviadas via WhatsApp</li>
+      <li>Data e hora das mensagens</li>
+      <li>Identificador da conta WhatsApp Business do cliente empresarial</li>
+    </ul>
+  </section>
+
+  <section>
+    <h3>Como usamos os dados</h3>
+    <p>Os dados recolhidos são utilizados exclusivamente para:</p>
+    <ul>
+      <li>Processar e responder às mensagens dos utilizadores em tempo real</li>
+      <li>Manter o contexto da conversa durante a sessão ativa</li>
+      <li>Melhorar a qualidade das respostas automáticas</li>
+      <li>Gerir o histórico de conversas para continuidade do atendimento</li>
+    </ul>
+    <div class="highlight-box">
+      <p>Os dados das mensagens não são vendidos, partilhados com terceiros para fins comerciais, nem utilizados para fins de publicidade ou marketing.</p>
+    </div>
+  </section>
+
+  <section>
+    <h3>Retenção de dados</h3>
+    <p>As mensagens processadas são retidas apenas pelo tempo necessário para prestação do serviço. O histórico de conversas pode ser eliminado a pedido do utilizador ou da empresa contratante. Dados de sessão temporários são eliminados automaticamente após o término da conversa.</p>
+  </section>
+
+  <section>
+    <h3>Partilha de dados com terceiros</h3>
+    <p>Para a prestação do serviço, os dados podem ser processados pelas seguintes plataformas terceiras, todas sujeitas às suas próprias políticas de privacidade:</p>
+    <ul>
+      <li>Meta Platforms (WhatsApp Business API) — transmissão de mensagens</li>
+      <li>Google (Gemini API / Google Sheets) — processamento de IA e armazenamento de configurações</li>
+      <li>n8n — orquestração de automação</li>
+    </ul>
+  </section>
+
+  <section>
+    <h3>Segurança</h3>
+    <p>Adotamos medidas técnicas e organizacionais para proteger os dados contra acesso não autorizado, perda ou divulgação indevida. Todas as comunicações são realizadas através de protocolos seguros (HTTPS/TLS).</p>
+  </section>
+
+  <section>
+    <h3>Direitos dos utilizadores</h3>
+    <p>Os utilizadores têm o direito de:</p>
+    <ul>
+      <li>Solicitar acesso aos seus dados pessoais</li>
+      <li>Solicitar a eliminação dos seus dados</li>
+      <li>Opor-se ao processamento dos seus dados</li>
+      <li>Apresentar reclamação junto da autoridade de proteção de dados competente</li>
+    </ul>
+  </section>
+
+  <section>
+    <h3>Utilização da WhatsApp Business API</h3>
+    <p>Este serviço utiliza a WhatsApp Business API fornecida pela Meta Platforms, Inc. O uso do serviço implica também a aceitação dos <a href="https://www.whatsapp.com/legal/terms-of-service" target="_blank">Termos de Serviço do WhatsApp</a> e da <a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank">Política de Privacidade do WhatsApp</a>.</p>
+    <p>As mensagens enviadas através deste serviço estão sujeitas às políticas de uso aceitável da Meta para a WhatsApp Business Platform.</p>
+  </section>
+
+  <hr class="divider"/>
+
+  <section>
+    <h3>Contacto</h3>
+    <p>Para questões relacionadas com privacidade ou para exercer os seus direitos, contacte-nos através do WhatsApp ou por email. Responderemos no prazo de 5 dias úteis.</p>
+    <div class="highlight-box">
+      <p>Última atualização: Junho de 2026. Esta política pode ser atualizada periodicamente. A versão mais recente estará sempre disponível nesta página.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Atendente AI · Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
